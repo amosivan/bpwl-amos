@@ -4,6 +4,6 @@
     "type": "project",
     "license": "GPL",
     "require": {
-        "nesbot/carbon": "^2.32"
+        "nesbot/carbon": "^3.15"
     }
 }
